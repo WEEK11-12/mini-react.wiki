@@ -4,7 +4,7 @@ Virtual DOM부터 Hooks까지 구현합니다.
 
 | 📋 프로젝트 기준 | 💬 팀 논의 | 📚 학습 자료 |
 |---|---|---|
-| [요구사항](링크) | [Core Time](https://github.com/orgs/WEEK11-12/discussions/categories/core-time) | [React 핵심 개념](링크) |
+| [요구사항](링크) | [Core Time](https://github.com/orgs/WEEK11-12/discussions/categories/core-time) | [React 핵심 개념](https://github.com/WEEK11-12/mini-react/wiki/%5BReference%5D-React-%ED%95%B5%EC%8B%AC-%EA%B0%9C%EB%85%90) |
 | [설계 문서](링크) | [Daily Scrum](https://github.com/orgs/WEEK11-12/discussions/categories/daily-scrum) | [개인 노트 모음](링크) |
 
 
